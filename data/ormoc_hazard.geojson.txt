@@ -1,0 +1,280 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.60835, 11.00476] },
+      "properties": {
+        "id": "1",
+        "name": "Ormoc City Hall / CDRRMO",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Reference point; city command center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.60882, 11.01307] },
+      "properties": {
+        "id": "2",
+        "name": "District 26 Barangay Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Barangay hall; OSM way 1149820999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.62107, 11.01267] },
+      "properties": {
+        "id": "3",
+        "name": "Alta Vista Barangay Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Barangay hall; OSM node 13099956988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.53644, 11.04561] },
+      "properties": {
+        "id": "4",
+        "name": "Old Barangay Hall (Licuma)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Barangay hall; OSM way 474534795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.614, 11.0029] },
+      "properties": {
+        "id": "5",
+        "name": "Can-adieng Barangay Hall / School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Barangay hall and school; GPS trace approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.59, 11.02] },
+      "properties": {
+        "id": "6",
+        "name": "Milagro Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Listed evacuation center; coordinates approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.6, 11.01] },
+      "properties": {
+        "id": "7",
+        "name": "Brgy. Dolores Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Listed evacuation center; coordinates approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.605, 11.008] },
+      "properties": {
+        "id": "8",
+        "name": "San Pablo Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Listed evacuation center; coordinates approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.595, 11.015] },
+      "properties": {
+        "id": "9",
+        "name": "Brgy. D.F. Mejia Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Listed evacuation center; coordinates approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.58, 11.03] },
+      "properties": {
+        "id": "10",
+        "name": "Naungan Barangay Evacuation Point",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Highest vulnerability index; coastal community; coordinates approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.614, 11.0029] },
+      "properties": {
+        "id": "11",
+        "name": "Can-adieng Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "High flood risk per UN-Habitat CDRA; flooded during Yolanda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.612, 11.005] },
+      "properties": {
+        "id": "12",
+        "name": "Lower Malbasag River Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Natural flood catchment; creek overflows with upland runoff"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.595, 11.025] },
+      "properties": {
+        "id": "13",
+        "name": "Lao Flood-Prone Area",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Moderate-high susceptibility; agricultural community"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.602, 11.018] },
+      "properties": {
+        "id": "14",
+        "name": "Tambulilid Flood-Prone Area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Largest barangay; riverine flooding; flood control priority"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.57, 11.035] },
+      "properties": {
+        "id": "15",
+        "name": "Liloan Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate-high susceptibility; riverine and coastal exposure"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.565, 11.04] },
+      "properties": {
+        "id": "16",
+        "name": "San Juan Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate-high susceptibility; coastal inundation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.585, 11.028] },
+      "properties": {
+        "id": "17",
+        "name": "Margen Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate-high susceptibility; riverine flooding"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.609, 11.006] },
+      "properties": {
+        "id": "18",
+        "name": "Real Street Flood-Prone Section",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "DPWH declogging operations conducted; flood-prone area"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.59, 11.02] },
+      "properties": {
+        "id": "19",
+        "name": "Milagro Landslide Area",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Upland barangay; moderate landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.55, 11.05] },
+      "properties": {
+        "id": "20",
+        "name": "Cabintan Landslide Area",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Upland barangay; moderate landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.56, 11.045] },
+      "properties": {
+        "id": "21",
+        "name": "Danao Landslide Area",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Upland barangay; moderate landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.61, 11.015] },
+      "properties": {
+        "id": "22",
+        "name": "Bagong Buhay Landslide Area",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate landslide susceptibility; low-lying flood-prone area"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.545, 11.055] },
+      "properties": {
+        "id": "23",
+        "name": "Liberty Landslide Area",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Upland barangay; moderate landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.62, 11.02] },
+      "properties": {
+        "id": "24",
+        "name": "Ipil Storm Surge Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal barangay; storm surge exposure"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [124.625, 11.025] },
+      "properties": {
+        "id": "25",
+        "name": "Punta Storm Surge Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal barangay; storm surge exposure"
+      }
+    }
+  ]
+}

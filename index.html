@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ormoc City Hazard &amp; Evacuation WebGIS</title>
+
+    <!-- Leaflet CSS from CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ormoc City Interactive Hazard &amp; Evacuation WebGIS</h1>
+        <p>Flood, Landslide &amp; Evacuation Center Mapping — Advanced ICT for Geodetic Engineering</p>
+    </header>
+
+    <main>
+        <!-- Map container -->
+        <div id="map"></div>
+
+        <!-- Sidebar with project information -->
+        <aside id="sidebar">
+            <h2>About This Map</h2>
+            <p>This WebGIS displays indicative flood and landslide risk zones and designated evacuation centers in Ormoc City, Leyte.</p>
+            <p><strong>Data sources:</strong> SpringerLink multi-hazard susceptibility study (2026), UN-Habitat CDRA, DPWH flood control records, League of Cities evacuation center list.</p>
+            <p class="note">Hazard risk levels are indicative and for academic demonstration only. Coordinates for some barangay-level points are approximate.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ormoc City WebGIS Project | Advanced ICT for Geodetic Engineering</p>
+    </footer>
+
+    <!-- Leaflet JavaScript from CDN (must load before script.js) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

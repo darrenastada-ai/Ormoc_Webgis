@@ -1,0 +1,26 @@
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes
+1,Ormoc City Hall / CDRRMO,Evacuation Center,Safe,11.00476,124.60835,Reference point; city command center
+2,District 26 Barangay Hall,Evacuation Center,Safe,11.01307,124.60882,Barangay hall; OSM way 1149820999
+3,Alta Vista Barangay Hall,Evacuation Center,Safe,11.01267,124.62107,Barangay hall; OSM node 13099956988
+4,Old Barangay Hall (Licuma),Evacuation Center,Safe,11.04561,124.53644,Barangay hall; OSM way 474534795
+5,Can-adieng Barangay Hall / School,Evacuation Center,Safe,11.0029,124.614,Barangay hall and school; GPS trace approximate
+6,Milagro Covered Court,Evacuation Center,Safe,11.0200,124.5900,Listed evacuation center; coordinates approximate
+7,Brgy. Dolores Covered Court,Evacuation Center,Safe,11.0100,124.6000,Listed evacuation center; coordinates approximate
+8,San Pablo Covered Court,Evacuation Center,Safe,11.0080,124.6050,Listed evacuation center; coordinates approximate
+9,Brgy. D.F. Mejia Covered Court,Evacuation Center,Safe,11.0150,124.5950,Listed evacuation center; coordinates approximate
+10,Naungan Barangay Evacuation Point,Evacuation Center,Safe,11.0300,124.5800,Highest vulnerability index; coastal community; coordinates approximate
+11,Can-adieng Flood Zone,Flood,High,11.0029,124.614,High flood risk per UN-Habitat CDRA; flooded during Yolanda
+12,Lower Malbasag River Flood Zone,Flood,High,11.0050,124.6120,Natural flood catchment; creek overflows with upland runoff
+13,Lao Flood-Prone Area,Flood,High,11.0250,124.5950,Moderate-high susceptibility; agricultural community
+14,Tambulilid Flood-Prone Area,Flood,Moderate,11.0180,124.6020,Largest barangay; riverine flooding; flood control priority
+15,Liloan Flood Zone,Flood,Moderate,11.0350,124.5700,Moderate-high susceptibility; riverine and coastal exposure
+16,San Juan Flood Zone,Flood,Moderate,11.0400,124.5650,Moderate-high susceptibility; coastal inundation
+17,Margen Flood Zone,Flood,Moderate,11.0280,124.5850,Moderate-high susceptibility; riverine flooding
+18,Real Street Flood-Prone Section,Flood,High,11.0060,124.6090,DPWH declogging operations conducted; flood-prone area
+19,Milagro Landslide Area,Landslide,Moderate,11.0200,124.5900,Upland barangay; moderate landslide susceptibility
+20,Cabintan Landslide Area,Landslide,Moderate,11.0500,124.5500,Upland barangay; moderate landslide susceptibility
+21,Danao Landslide Area,Landslide,Moderate,11.0450,124.5600,Upland barangay; moderate landslide susceptibility
+22,Bagong Buhay Landslide Area,Landslide,Moderate,11.0150,124.6100,Moderate landslide susceptibility; low-lying flood-prone area
+23,Liberty Landslide Area,Landslide,Moderate,11.0550,124.5450,Upland barangay; moderate landslide susceptibility
+24,Ipil Storm Surge Zone,Flood,Moderate,11.0200,124.6200,Coastal barangay; storm surge exposure
+25,Punta Storm Surge Zone,Flood,Moderate,11.0250,124.6250,Coastal barangay; storm surge exposure
